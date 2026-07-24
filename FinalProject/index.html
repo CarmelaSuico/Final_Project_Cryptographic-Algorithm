@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cryptographic Algorithm Tool</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Final Project: Cryptographic Algorithm Tool</h2>
+
+    <div class="form-group">
+      <label for="secretKey">Secret Key / Password</label>
+      <input type="text" id="secretKey" value="KEY" placeholder="Enter a secret key...">
+    </div>
+
+    <div class="form-group">
+      <label for="inputText">Input Text (Plaintext or Ciphertext)</label>
+      <textarea id="inputText" placeholder="Type or paste text here..."></textarea>
+    </div>
+
+    <div class="btn-group">
+      <button id="encryptBtn" class="btn-encrypt">Encrypt Plaintext</button>
+      <button id="decryptBtn" class="btn-decrypt">Decrypt Ciphertext</button>
+    </div>
+
+    <div class="form-group">
+      <label>Result Output</label>
+      <div id="outputText" class="output-box">Your result will appear here...</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
