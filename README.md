@@ -1,6 +1,6 @@
 **Cryptographic Algorithm**
 
-A lightweight, web-based encryption and decryption tool built with HTML, CSS, and vanilla JavaScript. This application implements a Modified Vigenère Cipher with dynamic index-based offsets to convert plain text into secure ciphertext and back.
+A lightweight, web-based encryption and decryption tool built with HTML, CSS, and JavaScript. This application implements a Modified Vigenère Cipher with dynamic index-based offsets to convert plain text into secure ciphertext and back.
 
 ---
 
